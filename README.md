@@ -4,7 +4,7 @@
 ### AI Systems Engineer • Autonomous Multi-Agent Systems • Cyber Threat Intelligence • Edge AI
 
 <p align="center">
-  <a href="https://mohansriramkunamsetty-portfolio-theta.vercel.app"><img src="https://img.shields.io/badge/🌐_Portfolio-Live_Site-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" /></a>
+  <a href="https://mokshasriram.xyz/"><img src="https://img.shields.io/badge/🌐_Portfolio-Live_Site-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" /></a>
   <a href="mailto:mohansriramkunamsetty@gmail.com"><img src="https://img.shields.io/badge/✉️_Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://x.com/SriRam41258"><img src="https://img.shields.io/badge/𝕏_Twitter-@SriRam41258-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
 </p>
@@ -116,26 +116,13 @@ Authored production feature implementations, security hardening patches, and tes
 
 ---
 
-### 📊 GitHub Activity & Metrics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SriRamkunamsetty&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Mohan Sriram's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SriRamkunamsetty&theme=tokyonight&hide_border=true" alt="Mohan Sriram's GitHub Streak" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SriRamkunamsetty&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="60%" />
-</div>
-
----
-
 <div align="center">
 
 ### 📬 Let's Connect & Collaborate
 
 Whether you're exploring autonomous agent architectures, AI-driven cyber defense, or production edge AI applications:
 
-<a href="https://mohansriramkunamsetty-portfolio-theta.vercel.app"><img src="https://img.shields.io/badge/Visit_Portfolio-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://mokshasriram.xyz/"><img src="https://img.shields.io/badge/Visit_Portfolio-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="mailto:mohansriramkunamsetty@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://x.com/SriRam41258"><img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter"/></a>
 
