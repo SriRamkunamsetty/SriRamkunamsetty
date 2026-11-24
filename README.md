@@ -18,11 +18,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Total_PRs_Authored-541+-blue?style=flat-square&logo=git&logoColor=white" alt="541 Total PRs" />
-  <img src="https://img.shields.io/badge/Merged_PRs-253+-2ea44f?style=flat-square&logo=github&logoColor=white" alt="253 Merged PRs" />
-  <img src="https://img.shields.io/badge/Lines_Added-+239,500+-success?style=flat-square&logo=git&logoColor=white" alt="239K+ LOC Added" />
-  <img src="https://img.shields.io/badge/LOC_Refactored--30,400+-critical?style=flat-square&logo=git&logoColor=white" alt="30K+ LOC Refactored" />
-  <img src="https://img.shields.io/badge/Repos_Contributed-38+-orange?style=flat-square&logo=github&logoColor=white" alt="38 Repos" />
+  <img src="https://img.shields.io/badge/IEEE--IGDTUW_OSW_10.0-1st_Place_National_Champion_(Rank_1)-ffd700?style=flat-square&logo=ieee&logoColor=black" alt="IEEE IGDTUW Rank 1 Champion" />
+  <img src="https://img.shields.io/badge/IEEE--SoC'26-National_Top_Contributor_(Rank_1)-ffd700?style=flat-square&logo=ieee&logoColor=black" alt="IEEE-SoC Rank 1" />
+  <img src="https://img.shields.io/badge/Google_PromptWars-Top_100_Worldwide_(50K+_Devs)-4285F4?style=flat-square&logo=google&logoColor=white" alt="PromptWars Top 100" />
+  <img src="https://img.shields.io/badge/Open_Source-250+_Merged_PRs_(540+_Authored)-f34f29?style=flat-square&logo=git&logoColor=white" alt="250+ Merged PRs" />
+  <img src="https://img.shields.io/badge/Public_Repos-235+_(280+_Total)-2ea44f?style=flat-square&logo=github&logoColor=white" alt="235+ Public Repos" />
 </p>
 
 </div>
@@ -31,12 +31,17 @@
 
 ### 🏛️ Target: Google Summer of Code (GSoC 2027)
 
-```yaml
-Focus Areas:   [ Autonomous Multi-Agent Systems, Edge/On-Device AI, Android Media3/Compose, Compiler/Systems Tooling ]
-Core Stacks:   [ Python (FastAPI, PyTorch), Kotlin (Jetpack Compose), TypeScript (Next.js 15), C/C++, AMD ROCm/HIP ]
-Track Record:  [ 2x National Rank #1 IEEE Champion • 253+ Merged PRs • 239K+ LOC Delivered across 38 Repositories ]
-Architecture:  [ Clean Architectures • Zero-Regression CI • Comprehensive Unit/Integration Testing (314+ Tests) ]
-```
+> [!IMPORTANT]
+> **🥇 1st Place Winner & National Champion (Rank 1 Nationwide) — IEEE IGDTUW Open Source Week 10.0**  
+> Secured **Rank #1 Nationwide / 1st Place Champion** organized by IEEE Student Branch & WIE Affinity Group, IGDTUW, Delhi (Nov 2026). Authored **245 PRs**, achieved **111 Upstream Merges**, delivered **+141,502 LOC**, and touched 1,382 files across all 11/11 event repositories with a decisive **+38 merge lead margin** over the 2nd-place runner-up.
+
+> [!IMPORTANT]
+> **🥇 National Top Contributor Award (Rank 1 Nationwide) — IEEE Summer of Code 2026 (`IEEE-SoC'26`)**  
+> Ranked **#1 out of all contributors across India** by IEEE Graphic Era Hill University Student Branch & CSE Department. Authored **296 PRs**, **143 Upstream Merges**, **+98,004 LOC Added**, and **437 production commits** across 27 repositories tracked real-time by the automated IEEE-SoC governance engine.
+
+> [!TIP]
+> **🌐 Top 100 Worldwide (Global Finalist) — Google PromptWars**  
+> Selected in the **Top 100 Globally out of 50,000+ developer participants worldwide** in Google's premier competitive prompting and generative AI challenge. Demonstrated elite LLM behavioral steering, multimodal reasoning, and structured output orchestration.
 
 ---
 
@@ -192,8 +197,12 @@ Architecture:  [ Clean Architectures • Zero-Regression CI • Comprehensive Un
 
 | Issuer | Certification Title | Verification ID / Link | Status |
 |---|---|---|---|
-| **Oracle** | **OCI Certified Generative AI Professional** | `329892241OCI26GAICP` | Valid through August 2028 |
-| **Oracle** | **OCI Certified AI Foundations Associate** | `329892241OCI26AICFA` | Valid through August 2028 |
+| **IEEE IGDTUW** | **1st Place Winner (National Champion)** | IEEE IGDTUW Open Source Week 10.0 (111 Merged PRs) | National Champion |
+| **IEEE GEHU** | **National Top Contributor Award (Rank 1)** | IEEE Summer of Code 2026 (143 Merged PRs) | National Champion |
+| **Google** | **Global Finalist (Top 100 Worldwide)** | Google PromptWars (50K+ Devs) | Global Standing |
+| **Oracle** | **Agentic AI Certified Foundations Associate** | `329892241AAI26OFA` | Valid through July 2028 |
+| **Oracle** | **Oracle AI Database Certified Foundations Associate** | `329892241OCI26DCFA` | Valid through August 2028 |
+| **Oracle** | **OCI AI Certified Foundations Associate** | `329892241OCI26AICFA` | Valid through August 2028 |
 | **Oracle** | **OCI Certified Foundations Associate** | `329892241OCI26FNDCFA` | Valid through August 2028 |
 | **Red Team Leaders** | **Certified LLM Security Professional (CLLMSP)** | [520a671689e1c4aa](https://courses.redteamleaders.com/exam-completion/520a671689e1c4aa) | Active Credential |
 | **Redis University** | **Redis Associate Developer** | `193271417` | Verified |
@@ -211,6 +220,31 @@ Architecture:  [ Clean Architectures • Zero-Regression CI • Comprehensive Un
 | **GitHub / LinkedIn** | **Career Essentials in GitHub Professional Certificate** | `a250e6dbd111f69a...` | Professional Credential |
 
 </details>
+
+---
+
+### 🤝 Open-Source Leadership (254+ Merged PRs • 541+ Authored • +209K Net LOC)
+
+Ranked **#1 Nationwide in both IEEE Open Source Programs** with massive production feature implementations, security hardening, and test suites across upstream codebases:
+
+#### 🥇 IEEE IGDTUW Open Source Week 10.0 (111 Merged PRs • 1st Place National Champion):
+- **[Tech4Aditya/pipOS](https://github.com/Tech4Aditya/pipOS):** **52 Merged PRs** (Virtual POSIX filesystem `PipFS`, Aero snap window manager 2.0, Web Audio DSP synthesizer bus, Web Crypto save vault) — *👑 #1 Top Contributor*
+- **[dhananjay6561/dot](https://github.com/dhananjay6561/dot):** **24 Merged PRs** (Android Media3 ExoPlayer, zero-allocation Compose canvas visualizer, background coroutines, process death recovery) — *👑 #1 Top Contributor*
+- **[SunnyAgrwl05/Swasthya-Sathi-AI](https://github.com/SunnyAgrwl05/Swasthya-Sathi-AI):** **12 Merged PRs** (Clinical RAG hallucination risk auditor, offline SMS emergency dispatch, worker attendance matrix) — *👑 #1 Top Contributor*
+- **[praveenscience/One-File-Tools](https://github.com/praveenscience/One-File-Tools):** **11 Merged PRs** (11 standalone zero-dependency HTML5/JS utilities: CORS debugger, Crontab explainer, AST sandbox) — *👑 #1 Top Contributor*
+- **[aasthag01-26/HackHub](https://github.com/aasthag01-26/HackHub---Hackathon-Platform):** **9 Merged PRs** (AI hackathon pitch judge copilot, digital certificate generator, mentor connection, glassmorphic UI) — *👑 #1 Top Contributor*
+- **[guptagauri04/AlgoShelf](https://github.com/guptagauri04/AlgoShelf):** **2 Merged PRs** (Interactive algorithm execution steppers, asymptotic complexity sliders) — *👑 #1 Top Contributor*
+- **[archangel2006/sahay](https://github.com/archangel2006/sahay):** **1 Merged PR** (Clinical Speech synthesis pitch/speed tuning, emergency hospital bed coordination)
+
+#### 🥇 IEEE Summer of Code 2026 (143 Merged PRs • National Top Contributor):
+- **[Ashwinchauhan89/Fintra-AI](https://github.com/Ashwinchauhan89/Fintra-AI):** **30 Merged PRs** (Predictive ML savings models, Redis Streams async workers, multi-service Docker)
+- **[Pranav-0440/threat-incident-management](https://github.com/Pranav-0440/threat-incident-management):** **29 Merged PRs** (Formula-injection defense, MITRE ATT&CK kill-chain mapping, SOC audit logs)
+- **[mudit108-code/Drive-Legal](https://github.com/mudit108-code/Drive-Legal):** **27 Merged PRs** (28 Indian states traffic law engine, Virtual Courts advisory, anti-phishing SMS scanner)
+- **[PxA-Labs/AutoMaintainer](https://github.com/PxA-Labs/AutoMaintainer):** **14 Merged PRs** (Autonomous agent sandboxing, AST security linters, multi-Python CI matrix)
+- **[PxA-Labs/AgentsScope](https://github.com/PxA-Labs/AgentsScope):** **10 Merged PRs** (Real-time agent telemetry stream, dynamic token pricing and model cost parity engine)
+- **[harshitSingh1/ShikshaSathi](https://github.com/harshitSingh1/ShikshaSathi):** **9 Merged PRs** (Multilingual smartboard co-teacher, 3-tier Gemini fallback, dual-language TTS)
+- **[JanmejaiPratapTonk-123/ResearchForge](https://github.com/JanmejaiPratapTonk-123/ResearchForge):** **7 Merged PRs** (ArXiv paper ingestion pipeline, citation BibTeX export, semantic search graphs)
+- **[Ambixion-Corp/thrivo-frontend](https://github.com/Ambixion-Corp/thrivo-frontend):** **6 Merged PRs** (Cap table equity dilution simulator, escrow delivery orders, digital NDA modal)
 
 ---
 
