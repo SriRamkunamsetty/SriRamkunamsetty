@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Achievement Timeline: IEEE-SoC 2026, IEEE OSW 10.0, Google PromptWars, Industry Certifications">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050914"/>
+      <stop offset="100%" stop-color="#0B132B"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="220" rx="16" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="219" rx="16" fill="none" stroke="#1E293B"/>
+
+  <!-- Horizontal Timeline Axis -->
+  <line x1="140" y1="68" x2="1060" y2="68" stroke="url(#lineGrad)" stroke-width="2.5"/>
+
+  <!-- Milestone 1: IEEE-SoC '26 -->
+  <g transform="translate(140, 68)">
+    <circle cx="0" cy="0" r="9" fill="#0B132B" stroke="#38BDF8" stroke-width="3"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#38BDF8">AUG – OCT 2026</text>
+    <text x="0" y="34" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">IEEE-SoC '26 (GEHU)</text>
+    <text x="0" y="56" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#7DD3FC">Rank #1 Nationwide</text>
+    <text x="0" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8">296 PRs · 143 Merged · 27 Repos</text>
+  </g>
+
+  <!-- Milestone 2: IEEE OSW 10.0 -->
+  <g transform="translate(445, 68)">
+    <circle cx="0" cy="0" r="9" fill="#0B132B" stroke="#38BDF8" stroke-width="3"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#38BDF8">NOV 2026</text>
+    <text x="0" y="34" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">IEEE OSW 10.0 (IGDTUW)</text>
+    <text x="0" y="56" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#7DD3FC">1st Place National Champion</text>
+    <text x="0" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8">245 PRs · 111 Merged · +141K LOC</text>
+  </g>
+
+  <!-- Milestone 3: Google PromptWars -->
+  <g transform="translate(755, 68)">
+    <circle cx="0" cy="0" r="9" fill="#0B132B" stroke="#38BDF8" stroke-width="3"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#38BDF8">GLOBAL FINALE</text>
+    <text x="0" y="34" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">Google PromptWars</text>
+    <text x="0" y="56" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#7DD3FC">Top 100 Worldwide</text>
+    <text x="0" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8">50,000+ Global Participants</text>
+  </g>
+
+  <!-- Milestone 4: Industry Credentials -->
+  <g transform="translate(1060, 68)">
+    <circle cx="0" cy="0" r="9" fill="#0B132B" stroke="#38BDF8" stroke-width="3"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#38BDF8">VERIFIED 2026–2029</text>
+    <text x="0" y="34" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#F8FAFC">Industry Credentials</text>
+    <text x="0" y="56" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#7DD3FC">Oracle · Red Team · Redis</text>
+    <text x="0" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#94A3B8">Agentic AI · CLLMSP · DataCamp</text>
+  </g>
+</svg>

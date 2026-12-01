@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Engineering Impact Dashboard: 541+ PRs Authored, 254+ Merged PRs, 38 OSS Repositories, 2x National Rank 1 and Global Top 100">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="100%" stop-color="#111C3D"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: PRs Authored -->
+  <g transform="translate(0, 10)">
+    <rect width="282" height="160" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="24" y="22" width="44" height="4" rx="2" fill="url(#accentBar)"/>
+    <text x="24" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" fill="#F8FAFC">541+</text>
+    <text x="24" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8" fill="#38BDF8">PRS AUTHORED</text>
+    <text x="24" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">Upstream OSS Contributions</text>
+  </g>
+
+  <!-- Card 2: Merged PRs -->
+  <g transform="translate(306, 10)">
+    <rect width="282" height="160" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="24" y="22" width="44" height="4" rx="2" fill="url(#accentBar)"/>
+    <text x="24" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" fill="#F8FAFC">254+</text>
+    <text x="24" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8" fill="#38BDF8">MERGED PRS</text>
+    <text x="24" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">100% CI Pass Rate · 38 Repos</text>
+  </g>
+
+  <!-- Card 3: Dual National Champion -->
+  <g transform="translate(612, 10)">
+    <rect width="282" height="160" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="24" y="22" width="44" height="4" rx="2" fill="url(#accentBar)"/>
+    <text x="24" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">2× #1</text>
+    <text x="24" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8" fill="#38BDF8">NATIONAL CHAMPION</text>
+    <text x="24" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">IEEE OSW 10.0 &amp; IEEE-SoC'26</text>
+  </g>
+
+  <!-- Card 4: Google PromptWars -->
+  <g transform="translate(918, 10)">
+    <rect width="282" height="160" rx="14" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
+    <rect x="24" y="22" width="44" height="4" rx="2" fill="url(#accentBar)"/>
+    <text x="24" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC">Top 100</text>
+    <text x="24" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" letter-spacing="0.8" fill="#38BDF8">GLOBAL FINALIST</text>
+    <text x="24" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">Google PromptWars (50K+ Devs)</text>
+  </g>
+</svg>
